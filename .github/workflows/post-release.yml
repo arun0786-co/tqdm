@@ -40,7 +40,7 @@ jobs:
         git push
         popd
     - run: make -C docs build
-    - uses: casperdcl/push-dir@v1
+    - uses: casperdcl/push-dir@e351785b3b8a4e27e0aa9cb9bbc9d32a74de036c # v1
       with:
         message: update static site
         branch: gh-pages
