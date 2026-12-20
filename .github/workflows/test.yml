@@ -118,7 +118,7 @@ jobs:
     - uses: snapcore/action-build@3bdaa03e1ba6bf59a65f84a751d943d549a54e79 # v1
       id: snap_build
     - if: github.event_name == 'push' && steps.collect_assets.outputs.snap_channel
-      uses: snapcore/action-publish@v1
+      uses: snapcore/action-publish@214b86e5ca036ead1668c79afb81e550e6c54d40 # v1
       with:
         snap: ${{ steps.snap_build.outputs.snap }}
         release: ${{ steps.collect_assets.outputs.snap_channel }}
