@@ -130,7 +130,7 @@ jobs:
         username: ${{ secrets.DOCKER_USR }}
         password: ${{ secrets.DOCKER_PWD }}
     - if: steps.collect_assets.outputs.docker_tags != ''
-      uses: docker/login-action@v4
+      uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4
       with:
         registry: ghcr.io
         username: ${{ github.actor }}
