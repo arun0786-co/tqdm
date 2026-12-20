@@ -83,7 +83,7 @@ jobs:
         make build .dockerignore Dockerfile snapcraft.yaml
         git diff
     - id: dist
-      uses: casperdcl/deploy-pypi@v3
+      uses: casperdcl/deploy-pypi@8f3dcf77ac6edd4cb41852ac4f79ebe4af772d59 # v3
       with:
         gpg_key: ${{ secrets.GPG_KEY }}
         upload: ${{ github.event_name == 'push' && startsWith(github.ref, 'refs/tags') }}
