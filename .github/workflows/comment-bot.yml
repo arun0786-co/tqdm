@@ -13,6 +13,6 @@ jobs:
       with:
         fetch-depth: 0
         token: ${{ secrets.GH_TOKEN || github.token }}
-    - uses: casperdcl/comment-bot@v1
+    - uses: casperdcl/comment-bot@1a83263fd5e2fc7a1676f2dffc1feeec6e96e1fd # v1
       with:
         token: ${{ secrets.GH_TOKEN || github.token }}
