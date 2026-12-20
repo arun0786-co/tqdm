@@ -115,7 +115,7 @@ jobs:
         gh release create --title "tqdm $tag stable" --draft --notes "$changelog" "$tag" dist/${{ steps.dist.outputs.whl }} dist/${{ steps.dist.outputs.whl_asc }} dist/${{ steps.dist.outputs.whl }}.intoto.jsonl
       env:
         GH_TOKEN: ${{ secrets.GH_TOKEN }}
-    - uses: snapcore/action-build@v1
+    - uses: snapcore/action-build@3bdaa03e1ba6bf59a65f84a751d943d549a54e79 # v1
       id: snap_build
     - if: github.event_name == 'push' && steps.collect_assets.outputs.snap_channel
       uses: snapcore/action-publish@v1
